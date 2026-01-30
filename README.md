@@ -9,13 +9,10 @@
 
 ## 🌟 Live Application
 
-**Deployed URL:** [Add your deployment URL here]
+Deployed URL:https://smart-recipe-generator-mu-eight.vercel.app/ 
 
 ## 📸 Screenshots
-
-[Add screenshots of your deployed application here]
-
----
+Drive Link: https://drive.google.com/drive/folders/1UjSgmEMgbVqz41LDrpovrJQkXfVg5c-I?usp=drive_link
 
 ## ✨ Key Features (Assignment Requirements Met)
 
@@ -66,77 +63,6 @@
 - React Hooks (useState, useEffect, useRef)
 - LocalStorage for persistence
 - No external state management needed
-
----
-
-## 🚀 Quick Start
-
-### Prerequisites
-```bash
-Node.js 16+ and npm
-```
-
-### Installation
-
-```bash
-# 1. Clone the repository
-git clone [your-repo-url]
-cd recipe-generator-pro
-
-# 2. Install dependencies
-npm install
-
-# 3. Get FREE API Keys
-# - Spoonacular: https://spoonacular.com/food-api (Register for free)
-# - Clarifai: https://clarifai.com/ (Sign up for free tier)
-
-# 4. Create .env file
-cp .env.example .env
-
-# 5. Add your API keys to .env
-VITE_SPOONACULAR_API_KEY=your_key_here
-VITE_CLARIFAI_PAT=your_pat_here
-
-# 6. Start development server
-npm run dev
-
-# 7. Open http://localhost:3000
-```
-
-### Build for Production
-
-```bash
-npm run build
-# Output: dist/ folder ready for deployment
-```
-
----
-
-## 📦 Deployment Guide
-
-### Option 1: Vercel (Recommended - 2 minutes)
-```bash
-# Install Vercel CLI
-npm i -g vercel
-
-# Deploy
-vercel
-
-# Add environment variables in Vercel dashboard
-# Settings → Environment Variables
-```
-
-### Option 2: Netlify
-```bash
-# Build command: npm run build
-# Publish directory: dist
-# Add environment variables in Site settings
-```
-
-### Option 3: Other Platforms
-Any static hosting service (GitHub Pages, Render, Railway, etc.)
-- Build: `npm run build`
-- Deploy: Upload `dist/` folder
 
 ---
 
@@ -221,26 +147,6 @@ recipe-generator-pro/
 
 ---
 
-## 🔑 API Setup Instructions
-
-### Spoonacular API (Recipe Data)
-1. Visit https://spoonacular.com/food-api
-2. Click "Get Started" → "Free" plan (150 requests/day)
-3. Create account and verify email
-4. Copy API key from dashboard
-5. Add to `.env`: `VITE_SPOONACULAR_API_KEY=your_key`
-
-### Clarifai AI (Image Recognition)
-1. Visit https://clarifai.com/
-2. Sign up for free account
-3. Go to Settings → Security → Create PAT (Personal Access Token)
-4. Copy PAT token
-5. Add to `.env`: `VITE_CLARIFAI_PAT=your_pat`
-
-**Note**: Free tiers are sufficient for this project. Upgrade only if needed.
-
----
-
 ## 🧪 Testing Checklist
 
 ### Functional Testing
@@ -270,27 +176,6 @@ recipe-generator-pro/
 - [x] Smooth scrolling
 - [x] No console errors
 
----
-
-## 🐛 Known Limitations & Future Enhancements
-
-### Current Limitations
-- API rate limits on free tier (150 requests/day for Spoonacular)
-- Image AI accuracy depends on photo quality
-- No user accounts (data stored locally)
-- English language only
-
-### Planned Enhancements
-- User authentication with backend
-- Shopping list generator
-- Meal planning calendar
-- Recipe sharing via links
-- Print-friendly recipe cards
-- Multi-language support
-- Advanced nutrition tracking
-- Voice search integration
-
----
 
 ## 📊 Performance Metrics
 
@@ -300,51 +185,4 @@ recipe-generator-pro/
 - **Bundle Size**: ~150KB gzipped
 - **API Response Time**: 500ms - 2s (depends on network)
 
----
 
-## 🤝 Contributing
-
-This is a technical assessment project. However, suggestions are welcome!
-
----
-
-## 📝 License
-
-This project was created as a technical assessment for a Software Engineering position.
-
----
-
-## 👨‍💻 Author
-
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [your-linkedin](https://linkedin.com/in/yourprofile)
-- Email: your.email@example.com
-
----
-
-## 🙏 Acknowledgments
-
-- **Spoonacular** for the comprehensive recipe API
-- **Clarifai** for AI-powered image recognition
-- **React Team** for the amazing framework
-- **Vite** for the blazing-fast build tool
-
----
-
-## 📞 Support
-
-If you encounter any issues during evaluation:
-1. Check that API keys are correctly set in `.env`
-2. Verify Node.js version is 16+
-3. Clear browser cache if UI issues occur
-4. Check browser console for specific errors
-
-For questions, contact: your.email@example.com
-
----
-
-**Built with ❤️ for the Software Engineering Position Assessment**
-
-**Time Investment**: ~8 hours (as requested)
-**Completion Date**: January 2025
